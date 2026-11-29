@@ -21,4 +21,3 @@ Les fichiers originaux incluent d'autres tables, notamment produits, vendeurs, p
 ## Accès dans Colab
 
 Le notebook utilise les URL de fichiers de ce dépôt et vérifie les empreintes. Aucun compte Kaggle ni montage Google Drive n'est nécessaire. Lors d'une exécution locale, il privilégie les fichiers déjà présents. Les exports de préparation écrivent uniquement dans `data/processed/` et `results/`.
-

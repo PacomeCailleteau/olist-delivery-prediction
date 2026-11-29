@@ -1,0 +1,342 @@
+[
+  {
+    "task": "classification",
+    "model": "Naïf",
+    "score": 0.06810265556321392,
+    "params": {}
+  },
+  {
+    "task": "classification",
+    "model": "Logistique",
+    "score": 0.19201824555621194,
+    "params": {
+      "model__class_weight": "balanced",
+      "model__C": 0.01
+    }
+  },
+  {
+    "task": "classification",
+    "model": "Logistique",
+    "score": 0.193202293141013,
+    "params": {
+      "model__class_weight": "balanced",
+      "model__C": 1
+    }
+  },
+  {
+    "task": "classification",
+    "model": "Logistique",
+    "score": 0.19082682620069463,
+    "params": {
+      "model__class_weight": null,
+      "model__C": 0.01
+    }
+  },
+  {
+    "task": "classification",
+    "model": "Logistique",
+    "score": 0.19316357872664264,
+    "params": {
+      "model__class_weight": "balanced",
+      "model__C": 10
+    }
+  },
+  {
+    "task": "classification",
+    "model": "Logistique polynomiale",
+    "score": 0.196265594435251,
+    "params": {
+      "model__class_weight": null,
+      "model__C": 0.01
+    }
+  },
+  {
+    "task": "classification",
+    "model": "Logistique polynomiale",
+    "score": 0.19524539349584058,
+    "params": {
+      "model__class_weight": "balanced",
+      "model__C": 0.01
+    }
+  },
+  {
+    "task": "classification",
+    "model": "Logistique polynomiale",
+    "score": 0.195478065696623,
+    "params": {
+      "model__class_weight": "balanced",
+      "model__C": 1
+    }
+  },
+  {
+    "task": "classification",
+    "model": "Logistique polynomiale",
+    "score": 0.204065008996894,
+    "params": {
+      "model__class_weight": null,
+      "model__C": 0.1
+    }
+  },
+  {
+    "task": "classification",
+    "model": "Forêt aléatoire",
+    "score": 0.20584677012061886,
+    "params": {
+      "model__n_estimators": 140,
+      "model__min_samples_leaf": 3,
+      "model__max_features": 1.0,
+      "model__max_depth": 18,
+      "model__class_weight": "balanced"
+    }
+  },
+  {
+    "task": "classification",
+    "model": "Forêt aléatoire",
+    "score": 0.21741182014367794,
+    "params": {
+      "model__n_estimators": 140,
+      "model__min_samples_leaf": 12,
+      "model__max_features": 1.0,
+      "model__max_depth": 18,
+      "model__class_weight": null
+    }
+  },
+  {
+    "task": "classification",
+    "model": "Forêt aléatoire",
+    "score": 0.209067936506243,
+    "params": {
+      "model__n_estimators": 80,
+      "model__min_samples_leaf": 3,
+      "model__max_features": 0.7,
+      "model__max_depth": 18,
+      "model__class_weight": "balanced"
+    }
+  },
+  {
+    "task": "classification",
+    "model": "Forêt aléatoire",
+    "score": 0.21471443616156,
+    "params": {
+      "model__n_estimators": 140,
+      "model__min_samples_leaf": 3,
+      "model__max_features": 0.7,
+      "model__max_depth": 10,
+      "model__class_weight": "balanced"
+    }
+  },
+  {
+    "task": "classification",
+    "model": "Gradient boosting",
+    "score": 0.2262665882928292,
+    "params": {
+      "model__min_samples_leaf": 30,
+      "model__max_leaf_nodes": 15,
+      "model__max_iter": 140,
+      "model__learning_rate": 0.05,
+      "model__l2_regularization": 10,
+      "model__class_weight": "balanced"
+    }
+  },
+  {
+    "task": "classification",
+    "model": "Gradient boosting",
+    "score": 0.225439441559073,
+    "params": {
+      "model__min_samples_leaf": 30,
+      "model__max_leaf_nodes": 31,
+      "model__max_iter": 80,
+      "model__learning_rate": 0.1,
+      "model__l2_regularization": 10,
+      "model__class_weight": "balanced"
+    }
+  },
+  {
+    "task": "classification",
+    "model": "Gradient boosting",
+    "score": 0.2261733501272885,
+    "params": {
+      "model__min_samples_leaf": 30,
+      "model__max_leaf_nodes": 15,
+      "model__max_iter": 80,
+      "model__learning_rate": 0.05,
+      "model__l2_regularization": 1,
+      "model__class_weight": null
+    }
+  },
+  {
+    "task": "classification",
+    "model": "Gradient boosting",
+    "score": 0.22289007139139014,
+    "params": {
+      "model__min_samples_leaf": 30,
+      "model__max_leaf_nodes": 15,
+      "model__max_iter": 140,
+      "model__learning_rate": 0.1,
+      "model__l2_regularization": 1,
+      "model__class_weight": "balanced"
+    }
+  },
+  {
+    "task": "regression",
+    "model": "Naïf",
+    "score": -6.1259916672385515,
+    "params": {}
+  },
+  {
+    "task": "regression",
+    "model": "Ridge",
+    "score": -4.840054466048741,
+    "params": {
+      "model__regressor__alpha": 0.1
+    }
+  },
+  {
+    "task": "regression",
+    "model": "Ridge",
+    "score": -4.840021439657201,
+    "params": {
+      "model__regressor__alpha": 1
+    }
+  },
+  {
+    "task": "regression",
+    "model": "Ridge",
+    "score": -4.839889114602707,
+    "params": {
+      "model__regressor__alpha": 10
+    }
+  },
+  {
+    "task": "regression",
+    "model": "Ridge",
+    "score": -4.842097667649904,
+    "params": {
+      "model__regressor__alpha": 100
+    }
+  },
+  {
+    "task": "regression",
+    "model": "Ridge polynomial",
+    "score": -4.808054185717432,
+    "params": {
+      "model__regressor__alpha": 1
+    }
+  },
+  {
+    "task": "regression",
+    "model": "Ridge polynomial",
+    "score": -4.807767715942135,
+    "params": {
+      "model__regressor__alpha": 10
+    }
+  },
+  {
+    "task": "regression",
+    "model": "Ridge polynomial",
+    "score": -4.809915953406234,
+    "params": {
+      "model__regressor__alpha": 100
+    }
+  },
+  {
+    "task": "regression",
+    "model": "Ridge polynomial",
+    "score": -4.848896704159861,
+    "params": {
+      "model__regressor__alpha": 1000
+    }
+  },
+  {
+    "task": "regression",
+    "model": "Forêt aléatoire",
+    "score": -4.968957600796568,
+    "params": {
+      "model__n_estimators": 80,
+      "model__min_samples_leaf": 3,
+      "model__max_features": 0.7,
+      "model__max_depth": 10
+    }
+  },
+  {
+    "task": "regression",
+    "model": "Forêt aléatoire",
+    "score": -4.968622966970376,
+    "params": {
+      "model__n_estimators": 140,
+      "model__min_samples_leaf": 3,
+      "model__max_features": 0.7,
+      "model__max_depth": 10
+    }
+  },
+  {
+    "task": "regression",
+    "model": "Forêt aléatoire",
+    "score": -4.977876965021924,
+    "params": {
+      "model__n_estimators": 140,
+      "model__min_samples_leaf": 3,
+      "model__max_features": 1.0,
+      "model__max_depth": 10
+    }
+  },
+  {
+    "task": "regression",
+    "model": "Forêt aléatoire",
+    "score": -4.920880463360541,
+    "params": {
+      "model__n_estimators": 80,
+      "model__min_samples_leaf": 12,
+      "model__max_features": 1.0,
+      "model__max_depth": 18
+    }
+  },
+  {
+    "task": "regression",
+    "model": "Gradient boosting",
+    "score": -4.692895235182831,
+    "params": {
+      "model__min_samples_leaf": 80,
+      "model__max_leaf_nodes": 15,
+      "model__max_iter": 140,
+      "model__learning_rate": 0.1,
+      "model__l2_regularization": 10
+    }
+  },
+  {
+    "task": "regression",
+    "model": "Gradient boosting",
+    "score": -4.669700299415842,
+    "params": {
+      "model__min_samples_leaf": 80,
+      "model__max_leaf_nodes": 31,
+      "model__max_iter": 140,
+      "model__learning_rate": 0.1,
+      "model__l2_regularization": 1
+    }
+  },
+  {
+    "task": "regression",
+    "model": "Gradient boosting",
+    "score": -4.7046203884581885,
+    "params": {
+      "model__min_samples_leaf": 30,
+      "model__max_leaf_nodes": 15,
+      "model__max_iter": 80,
+      "model__learning_rate": 0.1,
+      "model__l2_regularization": 10
+    }
+  },
+  {
+    "task": "regression",
+    "model": "Gradient boosting",
+    "score": -4.751429136865133,
+    "params": {
+      "model__min_samples_leaf": 80,
+      "model__max_leaf_nodes": 15,
+      "model__max_iter": 80,
+      "model__learning_rate": 0.05,
+      "model__l2_regularization": 10
+    }
+  }
+]

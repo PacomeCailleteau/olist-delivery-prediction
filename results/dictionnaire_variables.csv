@@ -1,0 +1,12 @@
+variable,type_métier,source,définition
+promised_days,int,commandes,jours calendaires promis à l'achat
+item_count,int,articles,nombre d'unités de la commande
+unique_products,int,articles,nombre de références distinctes
+unique_sellers,int,articles,nombre de vendeurs distincts
+items_value,float,articles,somme des prix en BRL
+freight_value,float,articles,somme des frais de port en BRL
+freight_share,float,articles,frais de port / (articles + frais de port)
+purchase_month,catégorie,commandes,"mois, modalités 1 à 12"
+purchase_weekday,catégorie,commandes,"jour, 0 lundi à 6 dimanche"
+purchase_period,catégorie,commandes,"nuit, matin, après-midi ou soir"
+customer_state,catégorie,clients,État brésilien de livraison
