@@ -1,0 +1,181 @@
+task,model,fold,fraction,n_train,partition,score
+classification,Naïf,1,0.15,7721,entraînement,0.07110477917368216
+classification,Naïf,1,0.15,7721,validation,0.06934193147385595
+classification,Naïf,1,0.5,25732,entraînement,0.0683196020519198
+classification,Naïf,1,0.5,25732,validation,0.06934193147385595
+classification,Naïf,1,1.0,51378,entraînement,0.06748024446261046
+classification,Naïf,1,1.0,51378,validation,0.06934193147385595
+classification,Naïf,2,0.15,7687,entraînement,0.06660595811109665
+classification,Naïf,2,0.15,7687,validation,0.06876021480270839
+classification,Naïf,2,0.5,25689,entraînement,0.06687687336992487
+classification,Naïf,2,0.5,25689,validation,0.06876021480270839
+classification,Naïf,2,1.0,51422,entraînement,0.06777254871455797
+classification,Naïf,2,1.0,51422,validation,0.06876021480270839
+classification,Naïf,3,0.15,7721,entraînement,0.06333376505633985
+classification,Naïf,3,0.15,7721,validation,0.06619937694704049
+classification,Naïf,3,0.5,25713,entraînement,0.06716446933457784
+classification,Naïf,3,0.5,25713,validation,0.06619937694704049
+classification,Naïf,3,1.0,51440,entraînement,0.06905132192846034
+classification,Naïf,3,1.0,51440,validation,0.06619937694704049
+classification,Logistique,1,0.15,7721,entraînement,0.22552178954526347
+classification,Logistique,1,0.15,7721,validation,0.1893312588531137
+classification,Logistique,1,0.5,25732,entraînement,0.20214786235630794
+classification,Logistique,1,0.5,25732,validation,0.19333044776073974
+classification,Logistique,1,1.0,51378,entraînement,0.1934301047273108
+classification,Logistique,1,1.0,51378,validation,0.1946529247493628
+classification,Logistique,2,0.15,7687,entraînement,0.1871141732490847
+classification,Logistique,2,0.15,7687,validation,0.180016457595702
+classification,Logistique,2,0.5,25689,entraînement,0.19490639296981038
+classification,Logistique,2,0.5,25689,validation,0.1901010976923116
+classification,Logistique,2,1.0,51422,entraînement,0.1966697371957842
+classification,Logistique,2,1.0,51422,validation,0.18974188496735428
+classification,Logistique,3,0.15,7721,entraînement,0.18968076831649164
+classification,Logistique,3,0.15,7721,validation,0.18521158351589342
+classification,Logistique,3,0.5,25713,entraînement,0.19622419260705226
+classification,Logistique,3,0.5,25713,validation,0.1947249475901319
+classification,Logistique,3,1.0,51440,entraînement,0.19971381561054039
+classification,Logistique,3,1.0,51440,validation,0.19735836708105234
+classification,Logistique polynomiale,1,0.15,7721,entraînement,0.24423488286118708
+classification,Logistique polynomiale,1,0.15,7721,validation,0.19451101597415127
+classification,Logistique polynomiale,1,0.5,25732,entraînement,0.22432063006271802
+classification,Logistique polynomiale,1,0.5,25732,validation,0.19990425049711058
+classification,Logistique polynomiale,1,1.0,51378,entraînement,0.2118799218779681
+classification,Logistique polynomiale,1,1.0,51378,validation,0.2037674731991892
+classification,Logistique polynomiale,2,0.15,7687,entraînement,0.20241670907713671
+classification,Logistique polynomiale,2,0.15,7687,validation,0.187550931777428
+classification,Logistique polynomiale,2,0.5,25689,entraînement,0.2112619624096374
+classification,Logistique polynomiale,2,0.5,25689,validation,0.20380196589381464
+classification,Logistique polynomiale,2,1.0,51422,entraînement,0.2120524679869979
+classification,Logistique polynomiale,2,1.0,51422,validation,0.20306853319396767
+classification,Logistique polynomiale,3,0.15,7721,entraînement,0.20335033966273844
+classification,Logistique polynomiale,3,0.15,7721,validation,0.2001117046922571
+classification,Logistique polynomiale,3,0.5,25713,entraînement,0.20862619644884
+classification,Logistique polynomiale,3,0.5,25713,validation,0.20960496024409764
+classification,Logistique polynomiale,3,1.0,51440,entraînement,0.21265308630702145
+classification,Logistique polynomiale,3,1.0,51440,validation,0.211422591167849
+classification,Forêt aléatoire,1,0.15,7721,entraînement,0.5093560694270993
+classification,Forêt aléatoire,1,0.15,7721,validation,0.16774347680160262
+classification,Forêt aléatoire,1,0.5,25732,entraînement,0.5142787304087757
+classification,Forêt aléatoire,1,0.5,25732,validation,0.20018124779623436
+classification,Forêt aléatoire,1,1.0,51378,entraînement,0.49030708778600873
+classification,Forêt aléatoire,1,1.0,51378,validation,0.21784757745352856
+classification,Forêt aléatoire,2,0.15,7687,entraînement,0.5190825463140732
+classification,Forêt aléatoire,2,0.15,7687,validation,0.17222099449969433
+classification,Forêt aléatoire,2,0.5,25689,entraînement,0.49702797452476666
+classification,Forêt aléatoire,2,0.5,25689,validation,0.2043404358637904
+classification,Forêt aléatoire,2,1.0,51422,entraînement,0.4853856579467018
+classification,Forêt aléatoire,2,1.0,51422,validation,0.2320873386249679
+classification,Forêt aléatoire,3,0.15,7721,entraînement,0.5740735392408601
+classification,Forêt aléatoire,3,0.15,7721,validation,0.1760791161483911
+classification,Forêt aléatoire,3,0.5,25713,entraînement,0.5090912889630019
+classification,Forêt aléatoire,3,0.5,25713,validation,0.20689821849663356
+classification,Forêt aléatoire,3,1.0,51440,entraînement,0.49474738222868764
+classification,Forêt aléatoire,3,1.0,51440,validation,0.23032102682905248
+classification,Gradient boosting,1,0.15,7721,entraînement,0.3791023822684345
+classification,Gradient boosting,1,0.15,7721,validation,0.19707015256487373
+classification,Gradient boosting,1,0.5,25732,entraînement,0.28521648277741807
+classification,Gradient boosting,1,0.5,25732,validation,0.22049381523101114
+classification,Gradient boosting,1,1.0,51378,entraînement,0.25919559302578965
+classification,Gradient boosting,1,1.0,51378,validation,0.22671193691276117
+classification,Gradient boosting,2,0.15,7687,entraînement,0.3435847224798769
+classification,Gradient boosting,2,0.15,7687,validation,0.1932625442852804
+classification,Gradient boosting,2,0.5,25689,entraînement,0.2683931380820707
+classification,Gradient boosting,2,0.5,25689,validation,0.22353028358497623
+classification,Gradient boosting,2,1.0,51422,entraînement,0.2508192552422897
+classification,Gradient boosting,2,1.0,51422,validation,0.22758034131619298
+classification,Gradient boosting,3,0.15,7721,entraînement,0.33185406289805264
+classification,Gradient boosting,3,0.15,7721,validation,0.19579247036798011
+classification,Gradient boosting,3,0.5,25713,entraînement,0.2774597397758075
+classification,Gradient boosting,3,0.5,25713,validation,0.22378773078274083
+classification,Gradient boosting,3,1.0,51440,entraînement,0.2555345388691957
+classification,Gradient boosting,3,1.0,51440,validation,0.23519118357909363
+regression,Naïf,1,0.15,7721,entraînement,6.239893421380843
+regression,Naïf,1,0.15,7721,validation,6.178152353428033
+regression,Naïf,1,0.5,25732,entraînement,6.181976168796165
+regression,Naïf,1,0.5,25732,validation,6.178074505617711
+regression,Naïf,1,1.0,51378,entraînement,6.099465973555838
+regression,Naïf,1,1.0,51378,validation,6.178076559024452
+regression,Naïf,2,0.15,7687,entraînement,6.159714543312663
+regression,Naïf,2,0.15,7687,validation,6.141956575198243
+regression,Naïf,2,0.5,25689,entraînement,6.147504980334572
+regression,Naïf,2,0.5,25689,validation,6.142247308840867
+regression,Naïf,2,1.0,51422,entraînement,6.117611836499581
+regression,Naïf,2,1.0,51422,validation,6.14189147429689
+regression,Naïf,3,0.15,7721,entraînement,6.104535211208489
+regression,Naïf,3,0.15,7721,validation,6.057734223112813
+regression,Naïf,3,0.5,25713,entraînement,6.158192996391075
+regression,Naïf,3,0.5,25713,validation,6.057049060462818
+regression,Naïf,3,1.0,51440,entraînement,6.159987144992728
+regression,Naïf,3,1.0,51440,validation,6.05703400920878
+regression,Ridge,1,0.15,7721,entraînement,4.933194458289157
+regression,Ridge,1,0.15,7721,validation,4.882196368817385
+regression,Ridge,1,0.5,25732,entraînement,4.873105927915266
+regression,Ridge,1,0.5,25732,validation,4.8666836909717395
+regression,Ridge,1,1.0,51378,entraînement,4.818333210968634
+regression,Ridge,1,1.0,51378,validation,4.864987857221743
+regression,Ridge,2,0.15,7687,entraînement,4.832230835350886
+regression,Ridge,2,0.15,7687,validation,4.889743562053355
+regression,Ridge,2,0.5,25689,entraînement,4.8380311575078805
+regression,Ridge,2,0.5,25689,validation,4.871176508145488
+regression,Ridge,2,1.0,51422,entraînement,4.816690132724032
+regression,Ridge,2,1.0,51422,validation,4.865653157665838
+regression,Ridge,3,0.15,7721,entraînement,4.780411186346363
+regression,Ridge,3,0.15,7721,validation,4.802511408739377
+regression,Ridge,3,0.5,25713,entraînement,4.853801619615842
+regression,Ridge,3,0.5,25713,validation,4.786986529651305
+regression,Ridge,3,1.0,51440,entraînement,4.861715843535755
+regression,Ridge,3,1.0,51440,validation,4.783494716675112
+regression,Ridge polynomial,1,0.15,7721,entraînement,4.887427044070883
+regression,Ridge polynomial,1,0.15,7721,validation,4.8563842411571585
+regression,Ridge polynomial,1,0.5,25732,entraînement,4.834704370410411
+regression,Ridge polynomial,1,0.5,25732,validation,4.836136348604654
+regression,Ridge polynomial,1,1.0,51378,entraînement,4.780720638399985
+regression,Ridge polynomial,1,1.0,51378,validation,4.831797602822121
+regression,Ridge polynomial,2,0.15,7687,entraînement,4.790748779615458
+regression,Ridge polynomial,2,0.15,7687,validation,4.8700561898848935
+regression,Ridge polynomial,2,0.5,25689,entraînement,4.804673508438267
+regression,Ridge polynomial,2,0.5,25689,validation,4.843032115124513
+regression,Ridge polynomial,2,1.0,51422,entraînement,4.78023157934965
+regression,Ridge polynomial,2,1.0,51422,validation,4.834359394713908
+regression,Ridge polynomial,3,0.15,7721,entraînement,4.737017513308196
+regression,Ridge polynomial,3,0.15,7721,validation,4.763664822204205
+regression,Ridge polynomial,3,0.5,25713,entraînement,4.820692538860251
+regression,Ridge polynomial,3,0.5,25713,validation,4.750302538589117
+regression,Ridge polynomial,3,1.0,51440,entraînement,4.825906296690429
+regression,Ridge polynomial,3,1.0,51440,validation,4.744805235056079
+regression,Forêt aléatoire,1,0.15,7721,entraînement,4.484713956355074
+regression,Forêt aléatoire,1,0.15,7721,validation,5.110881581190072
+regression,Forêt aléatoire,1,0.5,25732,entraînement,4.397365957273619
+regression,Forêt aléatoire,1,0.5,25732,validation,4.978761457985291
+regression,Forêt aléatoire,1,1.0,51378,entraînement,4.34785732937337
+regression,Forêt aléatoire,1,1.0,51378,validation,4.917881004448563
+regression,Forêt aléatoire,2,0.15,7687,entraînement,4.4077829867760085
+regression,Forêt aléatoire,2,0.15,7687,validation,5.073273975998077
+regression,Forêt aléatoire,2,0.5,25689,entraînement,4.369036299229222
+regression,Forêt aléatoire,2,0.5,25689,validation,4.98118993126839
+regression,Forêt aléatoire,2,1.0,51422,entraînement,4.351722325661569
+regression,Forêt aléatoire,2,1.0,51422,validation,4.904414950605417
+regression,Forêt aléatoire,3,0.15,7721,entraînement,4.342177902325278
+regression,Forêt aléatoire,3,0.15,7721,validation,5.034550390952007
+regression,Forêt aléatoire,3,0.5,25713,entraînement,4.408110414690276
+regression,Forêt aléatoire,3,0.5,25713,validation,4.900644157215613
+regression,Forêt aléatoire,3,1.0,51440,entraînement,4.414450428173551
+regression,Forêt aléatoire,3,1.0,51440,validation,4.842916359659288
+regression,Gradient boosting,1,0.15,7721,entraînement,4.28743554164544
+regression,Gradient boosting,1,0.15,7721,validation,4.811419021255577
+regression,Gradient boosting,1,0.5,25732,entraînement,4.44534768301636
+regression,Gradient boosting,1,0.5,25732,validation,4.705831644739404
+regression,Gradient boosting,1,1.0,51378,entraînement,4.486564233170955
+regression,Gradient boosting,1,1.0,51378,validation,4.687244714557942
+regression,Gradient boosting,2,0.15,7687,entraînement,4.213392200043047
+regression,Gradient boosting,2,0.15,7687,validation,4.823747032958414
+regression,Gradient boosting,2,0.5,25689,entraînement,4.431396271834902
+regression,Gradient boosting,2,0.5,25689,validation,4.715059127633177
+regression,Gradient boosting,2,1.0,51422,entraînement,4.482082996916536
+regression,Gradient boosting,2,1.0,51422,validation,4.671021897467555
+regression,Gradient boosting,3,0.15,7721,entraînement,4.169340514741357
+regression,Gradient boosting,3,0.15,7721,validation,4.708858681622272
+regression,Gradient boosting,3,0.5,25713,entraînement,4.468372605638343
+regression,Gradient boosting,3,0.5,25713,validation,4.635216918077061
+regression,Gradient boosting,3,1.0,51440,entraînement,4.5389066601911034
+regression,Gradient boosting,3,1.0,51440,validation,4.6001149415109355
