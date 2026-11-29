@@ -1,7 +1,6 @@
-étape,restantes,retirées_à_cette_étape
-commandes brutes,99441,0
-statut_livre,96478,2963
-date_livraison_connue,96470,8
-client_retrouve,96470,0
-articles_retrouves,96470,0
-dates_coherentes,96470,0
+etape,commandes
+Après jointures,99441
+Statut livré,96478
+Dates nécessaires connues,96470
+Client et panier connus,96470
+Dates cohérentes,96470

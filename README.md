@@ -1,57 +1,52 @@
 # Prédiction des délais de livraison Olist
 
-Nous réalisons ce projet d’apprentissage automatique en binôme, **Pacôme Cailleteau et Nicolas CHUSSEAU**, en FIL A3 à IMT Atlantique pour l’année 2026–2027.
+Nous réalisons ce projet en binôme, **Pacôme Cailleteau et Nicolas CHUSSEAU**, en FIL A3 à IMT Atlantique pour l'année 2026-2027.
 
-## Exécuter notre projet
+## Notre rendu intermédiaire
 
-[Ouvrir notre notebook principal dans Google Colab](https://colab.research.google.com/github/PacomeCailleteau/olist-delivery-prediction/blob/main/olist_delivery_prediction.ipynb)
+[Ouvrir notre notebook dans Google Colab](https://colab.research.google.com/github/PacomeCailleteau/olist-delivery-prediction/blob/main/olist_delivery_prediction.ipynb)
 
-[Ouvrir notre notebook des essais dans Google Colab](https://colab.research.google.com/github/PacomeCailleteau/olist-delivery-prediction/blob/main/essais_et_limites.ipynb)
+Nous suivons une progression en quatre étapes, avec les méthodes vues en cours :
 
-Dans Colab, nous lançons les cellules avec **Exécution > Tout exécuter**. Nous installons les versions nécessaires dans la première cellule, puis nous chargeons automatiquement les données depuis GitHub et vérifions leurs empreintes.
+1. **Construire un DataFrame à partir des CSV** : chargement, contrôles des types et des valeurs manquantes, agrégation des articles, jointures, sélection des commandes et création des variables.
+2. **Préparer les données** : partitions entraînement / validation / test d'environ 60 % / 20 % / 20 %, sans client commun entre elles, puis imputation, standardisation et encodage dans des pipelines.
+3. **Explorer les données** : statistiques, distributions, valeurs extrêmes, déséquilibre des retards, corrélations, ACP et K-means avec comparaison des profils.
+4. **Établir les premières références** : modèle naïf, modèle linéaire régularisé et forêt aléatoire pour chaque tâche, avec tableaux et graphiques sur validation.
 
-En local, nous utilisons Python 3.11 dans un environnement virtuel et les dépendances de `requirements.txt`. Nous ouvrons ensuite le notebook avec Jupyter ou un IDE compatible, depuis la racine du dépôt. Les optimisations et les courbes demandent plusieurs minutes selon le processeur.
+Nous abordons deux objectifs : estimer le délai réel en jours par **régression**, et prévoir le dépassement du jour promis par **classification**. Nous utilisons Ridge et la régression logistique comme modèles linéaires, puis des forêts aléatoires comme modèles d'ensemble. Nous comparons la MAE et la RMSE pour les délais, et notamment la précision moyenne (AP), la précision et le rappel pour les retards.
 
-## Nos objectifs et nos données
+## Exécuter notre notebook
 
-Nous abordons le problème de deux façons.
+Dans Colab, nous lançons **Exécution > Tout exécuter**. La première cellule installe les versions nécessaires, puis nous chargeons les données automatiquement depuis une version figée de notre dépôt GitHub.
 
-- **Régression** pour estimer le délai réel de livraison, en jours depuis l’achat.
-- **Classification** pour prédire si la livraison dépassera la date calendaire promise.
+En local, nous utilisons Python 3.11, les dépendances de `requirements.txt` et un environnement Jupyter compatible. Nous ouvrons le notebook depuis la racine du dépôt. Les fichiers de données déjà présents sont chargés en priorité. Les résultats affichés sont conservés dans le notebook et les tableaux sont exportés dans `results/`.
 
-Nous construisons une table avec une ligne par commande livrée admissible et **onze variables explicatives**, sept numériques et quatre catégorielles. Nous gardons les commandes d’un même client dans une seule partition lors des découpages.
+## Nos données
 
-Nous utilisons trois tables originales, celles des commandes, des articles et des clients. Le jeu de données contient environ 100 000 commandes réelles anonymisées, passées au Brésil entre 2016 et 2018.
+Nous utilisons trois tables originales du [jeu Olist sur Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) : commandes, articles et clients. Nous reconstruisons une ligne par commande livrée exploitable, avec **onze variables explicatives : sept numériques et quatre catégorielles**, plus les deux cibles.
 
-[Jeu original publié par Olist sur Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+Nous agrégeons les articles avant les jointures pour éviter de dupliquer les commandes. Nous excluons des entrées du modèle les identifiants et les informations postérieures à l'achat. Nous supposons que les données du panier, du transport, de l'adresse et de la date promise étaient connues à l'achat ; nous devrons confirmer cette disponibilité pour une utilisation opérationnelle.
 
-[Sources, version, empreintes et licence des données](data/README.md)
+[Provenance, version et licence des données](data/README.md)
 
-## Nos livrables
-
-| Fichier | Contenu |
+| Fichier ou dossier | Contenu |
 |---|---|
-| `olist_delivery_prediction.ipynb` | Préparation, EDA, ACP, clustering, anomalies, modèles, optimisation et évaluation |
-| `essais_et_limites.ipynb` | Erreurs de jointure et de dates, ablations et variantes moins concluantes |
+| `olist_delivery_prediction.ipynb` | Notre unique notebook pour le rendu intermédiaire, avec code, explications et résultats |
 | `data/raw/` | Trois CSV originaux compressés sans modification |
-| `data/manifest.json` | Source et SHA-256 des CSV décompressés |
-| `data/processed/olist_orders_model.csv.gz` | Table par commande que nous reconstruisons dans le notebook |
-| `results/` | Audits, métriques et recherches que nous exportons depuis les notebooks |
+| `data/manifest.json` | Source, tailles et empreintes SHA-256 des CSV décompressés |
+| `data/processed/olist_orders_model.csv.gz` | DataFrame par commande reconstruit dans le notebook |
+| `results/` | Contrôles des données, partitions, profils des groupes et métriques de validation |
 
-## Notre méthode
+## Limites et suite du projet
 
-Nous réservons environ 20 % des observations au test et utilisons une validation croisée imbriquée à **3 plis externes et 2 plis internes**, identiques pour tous les modèles. Nous ajustons les imputations, transformations et encodages dans chaque pli. Nous évaluons jusqu’à quatre configurations par modèle, puis réajustons les modèles retenus sur tout le jeu de développement.
+Nous étudions les délais parmi les commandes livrées, sans prévoir les annulations. Nous mesurons la généralisation à d'autres clients du même historique de 2016-2018, sans simuler une période future. Nous comparons les modèles sur validation et ne réévaluons pas le test dans ce rendu. Le test a déjà été consulté dans une première version du projet, ce qui limite son indépendance pour l'évaluation finale.
 
-Pour chaque tâche, nous comparons une référence naïve, un modèle linéaire régularisé, sa variante polynomiale, une forêt aléatoire et un gradient boosting par histogrammes. Nous présentons les courbes d’apprentissage et les recherches d’hyperparamètres avec des graphiques en coordonnées parallèles. Nous choisissons les modèles sur validation avant notre comparaison finale sur test.
+Nous couvrons les trois attentes du rendu intermédiaire : exploration et non supervisé, préparation et partitions, puis références linéaires et d'ensemble. Pour le **rendu final**, nous devrons encore travailler les améliorations de variables, les variantes polynomiales régularisées, un ensemble plus avancé, l'optimisation avec validation croisée imbriquée, les courbes d'apprentissage, les graphiques en coordonnées parallèles et l'évaluation finale. Nous documenterons alors les essais moins concluants dans un notebook séparé.
 
-Nous évaluons la généralisation à d’autres clients du même historique de commandes livrées. Avant une utilisation opérationnelle, nous devrions confirmer que les valeurs exportées étaient bien disponibles à l’achat et évaluer la généralisation à une période future. Après notre évaluation finale, nous considérons le jeu de test comme déjà consulté.
+## Travail connexe
 
-## Nos références
+Nous avons consulté le [projet de Camille Le Roy sur les retards Olist](https://camille-le-roy.github.io/projects/ecommerce_predicting_delivery_delay/), qui utilise XGBoost et des variables logistiques supplémentaires. Nous construisons nos propres références avec les modèles du cours et traitons aussi la régression. Nous ne cherchons pas à reproduire ses scores.
 
-[Camille Le Roy, prédiction des retards avec XGBoost](https://camille-le-roy.github.io/projects/ecommerce_predicting_delivery_delay/)
+## Utilisation de l'intelligence artificielle
 
-[Validation croisée imbriquée, documentation scikit-learn](https://scikit-learn.org/1.7/auto_examples/model_selection/plot_nested_cross_validation_iris.html)
-
-## Utilisation de l’intelligence artificielle
-
-Nous nous sommes aidés de l’intelligence artificielle pour rédiger du code et pour comprendre certaines notions.
+Nous nous sommes aidés de l'intelligence artificielle pour rédiger du code et pour comprendre certaines notions.

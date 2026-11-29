@@ -6,7 +6,7 @@ Nous conservons la licence [CC BY-NC-SA 4.0](https://creativecommons.org/license
 
 ## Version de notre jeu de données
 
-Nous avons téléchargé l’archive Kaggle le 29 novembre 2026 et retenu trois fichiers dans `raw/`. Nous les avons compressés en gzip en conservant exactement les octets des CSV originaux. Nous enregistrons dans `manifest.json` leur empreinte SHA-256 après décompression, leur taille et leur source. Nous vérifions ces empreintes avant chaque chargement.
+Nous avons téléchargé l’archive Kaggle le 29 novembre 2026 et retenu trois fichiers dans `raw/`. Nous les avons compressés en gzip en conservant exactement les octets des CSV originaux. Nous enregistrons dans `manifest.json` leur empreinte SHA-256 après décompression, leur taille et leur source. Le notebook charge les fichiers GitHub dans la version figée `4a9d15a1a04a6f4f9a18c49d639d0a14320008c3`, ou les copies locales lorsqu'elles sont présentes.
 
 | Fichier | Unité |
 |---|---|
@@ -20,4 +20,4 @@ Le jeu original comprend aussi les produits, les vendeurs, les paiements et les 
 
 ## Chargement de nos données
 
-Dans Colab, nous chargeons automatiquement les fichiers depuis GitHub et vérifions leurs empreintes. En local, nous privilégions les fichiers déjà présents. Nous enregistrons les données préparées dans `data/processed/` et les résultats dans `results/`.
+Dans Colab, nous chargeons automatiquement les trois CSV compressés depuis GitHub avec `pandas.read_csv`. En local, nous privilégions les fichiers déjà présents. Nous agrégeons les articles par commande, puis joignons les clients et les commandes. Nous enregistrons les données préparées dans `data/processed/` et les tableaux du rendu intermédiaire dans `results/`.

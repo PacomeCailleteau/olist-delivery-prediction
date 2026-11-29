@@ -1,0 +1,35 @@
+{
+  "livrable": "intermédiaire",
+  "commandes": 96470,
+  "variables_explicatives": 11,
+  "partitions": [
+    {
+      "partition": "entraînement",
+      "commandes": 57915,
+      "clients": 56010,
+      "part_commandes": 0.6003420752565565,
+      "taux_retard": 0.06725373392040059
+    },
+    {
+      "partition": "validation",
+      "commandes": 19260,
+      "clients": 18670,
+      "part_commandes": 0.1996475588265782,
+      "taux_retard": 0.06869158878504673
+    },
+    {
+      "partition": "test",
+      "commandes": 19295,
+      "clients": 18670,
+      "part_commandes": 0.20001036591686536,
+      "taux_retard": 0.06820419797875098
+    }
+  ],
+  "k_clusters": 2,
+  "variance_ACP_2_axes": 0.5210481426122684,
+  "classification_retenue_validation": "Forêt aléatoire",
+  "AP_validation": 0.210083307803889,
+  "regression_retenue_validation": "Forêt aléatoire",
+  "MAE_validation_jours": 4.872962576285121,
+  "test_reevalue_dans_ce_notebook": false
+}
