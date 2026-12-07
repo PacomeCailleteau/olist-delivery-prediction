@@ -1,33 +1,35 @@
 # Prédiction des délais de livraison Olist
 
-Nous réalisons ce projet en binôme, **Pacôme Cailleteau et Nicolas CHUSSEAU**, en FIL A3 à IMT Atlantique en 2026-2027. À partir des données Olist, nous estimons le délai de livraison en jours et nous cherchons à repérer les commandes qui arriveront après le jour promis.
+Projet réalisé par **Pacôme Cailleteau et Nicolas CHUSSEAU**, en FIL A3 à IMT Atlantique en 2026-2027. À partir des données Olist, nous cherchons à estimer le délai de livraison en jours et à repérer les commandes qui arriveront après le jour promis.
 
 [Ouvrir notre notebook principal dans Google Colab](https://colab.research.google.com/github/PacomeCailleteau/olist-delivery-prediction/blob/main/olist_delivery_prediction.ipynb)
 
 [Ouvrir notre notebook des essais dans Google Colab](https://colab.research.google.com/github/PacomeCailleteau/olist-delivery-prediction/blob/main/essais_et_limites.ipynb)
 
-Dans Colab, nous choisissons **Exécution → Tout exécuter**. Les données se chargent automatiquement depuis ce dépôt. En local, nous ouvrons le notebook depuis la racine du dépôt dans un environnement Jupyter, avec les versions de `requirements.txt`. La recherche de paramètres et les courbes d'apprentissage demandent plusieurs minutes.
+Dans Colab, choisir **Exécution → Tout exécuter**. Les données se chargent automatiquement depuis ce dépôt. En local, ouvrir le notebook depuis la racine du dépôt dans un environnement Jupyter, avec les versions de `requirements.txt`. La recherche de paramètres et les courbes d'apprentissage demandent plusieurs minutes.
 
 ## Notre démarche
 
-1. Nous agrégeons les articles et joignons les commandes, les paniers et les clients. Nous obtenons 96 470 commandes livrées exploitables, avec onze variables explicatives et deux cibles.
-2. Nous répartissons les commandes par client entre entraînement, validation et test. Nous étudions les distributions, les valeurs manquantes et atypiques, les corrélations et les profils obtenus avec l'ACP et K-means.
-3. Nous comparons les références naïves, les modèles linéaires régularisés, leurs variantes polynomiales, les forêts et le gradient boosting. Nous cherchons leurs paramètres avec les mêmes plis groupés en validation croisée imbriquée.
-4. Nous examinons les coordonnées parallèles, les courbes d'apprentissage et les scores de tous les modèles sur le test. Le notebook des essais montre l'effet d'une jointure directe, d'une définition du retard à l'heure près et d'une réduction à deux axes d'ACP.
+1. Agrégation des articles et jointure des commandes avec les paniers et les clients. La table obtenue compte 96 470 commandes livrées exploitables, avec onze variables explicatives et deux cibles.
+2. Répartition des commandes par client entre entraînement, validation et test. L'exploration couvre les distributions, les valeurs manquantes et atypiques, les corrélations et les profils obtenus avec l'ACP et K-means.
+3. Comparaison des références naïves, des modèles linéaires régularisés et de leurs variantes polynomiales, des forêts et du gradient boosting. Les paramètres sont réglés par validation croisée imbriquée, avec les mêmes plis groupés.
+4. Analyse des graphiques en coordonnées parallèles, des courbes d'apprentissage et des scores de tous les modèles sur le test.
 
-Nous réglons les modèles sur les données de développement. Nous réservons le jeu de test à la comparaison finale de cette version. Les résultats portent sur des clients distincts au sein de l'historique Olist.
+Nous avons réglé les modèles sur les données de développement (entraînement et validation) et réservé le jeu de test à la comparaison finale de cette version. Il s’agit d’une évaluation rétrospective sur l’historique Olist. Les scores du test portent sur des commandes passées de clients distincts de ceux du développement.
+
+Le notebook des essais explique deux choix de préparation, l'agrégation des articles avant la jointure et la définition du retard en jours calendaires. La comparaison des scores sur la validation, avec et sans réduction à deux axes, motive l'usage de l'ACP pour la visualisation.
 
 ## Fichiers et données
 
 | Fichier ou dossier | Contenu |
 |---|---|
 | `olist_delivery_prediction.ipynb` | Notre rendu principal, de la préparation des données à l'évaluation finale |
-| `essais_et_limites.ipynb` | Nos essais moins concluants |
+| [`essais_et_limites.ipynb`](essais_et_limites.ipynb) | Les essais qui motivent nos choix de préparation et l'usage de l'ACP |
 | `data/raw/` | Trois CSV d'origine compressés |
 | `data/processed/` et `results/` | Table et résultats archivés du rendu intermédiaire |
 
 [Provenance, version et licence des données](data/README.md)
 
-Nous avons consulté le [projet de Camille Le Roy](https://camille-le-roy.github.io/projects/ecommerce_predicting_delivery_delay/), qui utilise XGBoost et davantage de variables logistiques. Nous ajoutons l'estimation du délai en jours et retenons des variables que nous supposons disponibles à l'achat.
+Nous avons consulté le [projet de Camille Le Roy](https://camille-le-roy.github.io/projects/ecommerce_predicting_delivery_delay/), qui utilise XGBoost et davantage de variables logistiques. Notre étude ajoute l'estimation du délai en jours et se limite aux variables supposées disponibles à l'achat.
 
-Nous nous sommes aidés de l’intelligence artificielle pour rédiger du code et pour comprendre certaines notions.
+Nous avons utilisé l’intelligence artificielle pour rédiger du code et comprendre certaines notions.
