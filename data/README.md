@@ -14,10 +14,10 @@ Nous avons téléchargé l’archive Kaggle le 29 novembre 2026 et retenu trois 
 | `olist_order_items_dataset.csv.gz` | Une unité vendue dans une commande |
 | `olist_customers_dataset.csv.gz` | Un identifiant client par commande, avec identifiant client stable et localisation |
 
-Nous reconstruisons `processed/olist_orders_model.csv.gz` dans le notebook. Nous y conservons une ligne par commande livrée admissible, onze variables candidates, deux cibles et les identifiants nécessaires à l’audit et au regroupement par client. Nous utilisons les identifiants pour ces contrôles et pour les jointures.
+Nous conservons `processed/olist_orders_model.csv.gz`, issu du rendu intermédiaire, pour reproduire l'essai de réduction de dimension. Ce fichier contient une ligne par commande livrée exploitable, onze variables candidates, deux cibles et deux identifiants utilisés pour les contrôles et le découpage par client.
 
 Le jeu original comprend aussi les produits, les vendeurs, les paiements et les avis. Pour les intégrer, nous devrions vérifier le grain des tables, leur qualité et la disponibilité des informations au moment de l’achat.
 
 ## Chargement de nos données
 
-Dans Colab, nous chargeons automatiquement les trois CSV compressés depuis GitHub avec `pandas.read_csv`. En local, nous privilégions les fichiers déjà présents. Nous agrégeons les articles par commande, puis joignons les clients et les commandes. Nous enregistrons les données préparées dans `data/processed/` et les tableaux du rendu intermédiaire dans `results/`.
+Dans Colab, nous chargeons automatiquement les trois CSV compressés depuis GitHub avec `pandas.read_csv`. En local, nous privilégions les fichiers déjà présents. Dans le notebook principal, nous reconstruisons le DataFrame à partir des trois CSV et affichons les résultats du rendu final directement dans les cellules. Le dossier `results/` conserve les tableaux du rendu intermédiaire.
