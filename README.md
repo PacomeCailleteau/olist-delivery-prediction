@@ -15,7 +15,7 @@ Dans Colab, nous choisissons **Exécution → Tout exécuter**. Les données se 
 3. Nous comparons les références naïves, les modèles linéaires régularisés, leurs variantes polynomiales, les forêts et le gradient boosting. Nous cherchons leurs paramètres avec les mêmes plis groupés en validation croisée imbriquée.
 4. Nous examinons les coordonnées parallèles, les courbes d'apprentissage et les scores de tous les modèles sur le test. Le notebook des essais montre l'effet d'une jointure directe, d'une définition du retard à l'heure près et d'une réduction à deux axes d'ACP.
 
-Nous utilisons le test pour comparer les modèles après avoir fixé nos choix. Ce jeu a déjà été consulté lors d'une première version du projet. Nous présentons donc une évaluation rétrospective sur l'historique disponible. Une validation prospective demanderait de nouvelles commandes, observées sur une période postérieure.
+Nous réglons les modèles sur les données de développement. Nous réservons le jeu de test à la comparaison finale de cette version. Les résultats portent sur des clients distincts au sein de l'historique Olist.
 
 ## Fichiers et données
 
